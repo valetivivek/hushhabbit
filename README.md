@@ -85,8 +85,8 @@ app/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/HushHabbit.git
-   cd HushHabbit
+   git clone https://github.com/valetivivek/hushhabbit.git
+   cd hushhabbit
    ```
 
 2. **Open in Android Studio**
